@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music Player</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0d0d0d;
+      color: #fff;
+    }
+    .player {
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      max-width: 600px;
+      margin: 50px auto;
+      background-color: #1a1a1a;
+      border-radius: 10px;
+    }
+    .track-info {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .track-info img {
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+      margin-right: 15px;
+    }
+    .track-details {
+      display: flex;
+      flex-direction: column;
+    }
+    .track-details .title {
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+    .track-details .artist {
+      font-size: 0.95em;
+      color: #aaa;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+    .buttons button {
+      background-color: transparent;
+      color: #fff;
+      border: none;
+      font-size: 1.5em;
+      cursor: pointer;
+    }
+    .progress-container {
+      flex-grow: 1;
+      margin: 0 15px;
+      height: 5px;
+      background-color: #333;
+      border-radius: 5px;
+      position: relative;
+    }
+    .progress {
+      height: 100%;
+      width: 55%;
+      background-color: #fff;
+      border-radius: 5px;
+    }
+    .time {
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="player">
+    <div class="track-info">
+      <img src="album-cover.jpg" alt="Album Cover" />
+      <div class="track-details">
+        <div class="title">Daylight</div>
+        <div class="artist">David Kushner</div>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="buttons">
+        <button>⏮️</button>
+        <button>⏯️</button>
+        <button>⏭️</button>
+      </div>
+      <div class="progress-container">
+        <div class="progress"></div>
+      </div>
+      <div class="time">1:55 / 3:33</div>
+    </div>
+  </div>
+</body>
+</html>
